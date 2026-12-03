@@ -2,7 +2,7 @@
   stdenv,
   coreutils-full,
   gegl,
-  gimp2,
+  gimp,
   git,
   gnumake,
   icon-slicer,
@@ -17,7 +17,7 @@ stdenv.mkDerivation {
   nativeBuildInputs = [
     coreutils-full
     gegl.dev
-    gimp2
+    gimp
     git
     gnumake
     icon-slicer
